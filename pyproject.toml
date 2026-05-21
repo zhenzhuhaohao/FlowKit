@@ -1,0 +1,15 @@
+[project]
+name = "flowkit"
+version = "0.1.0"
+description = "Automation information management tool integrating with FlowUs"
+requires-python = ">=3.10"
+dependencies = [
+    "click",
+    "httpx",
+    "readability-lxml",
+    "playwright",
+    "apscheduler",
+    "jinja2",
+    "loguru",
+    "python-dotenv",
+]
